@@ -1,0 +1,26 @@
+{
+  "formatVersion": 1,
+  "snapshotId": "20260713T092754.050Z-15fcd661",
+  "commitHash": "15fcd661b56782d2b8b5b1f860001336578291ab",
+  "tagName": "snapshot/20260713/v0001-092754050Z",
+  "dailyVersion": 1,
+  "createdAt": "2026-07-13T09:27:54.050Z",
+  "operation": "agent_team_memory_before",
+  "gitEngine": "system",
+  "gitEnginePolicy": "auto",
+  "systemGitAvailable": true,
+  "scope": "agent",
+  "scopeId": "fa94ba6aa07e",
+  "agentId": "fa94ba6aa07e",
+  "sourceSet": {
+    "includeSessions": false
+  },
+  "files": [
+    {
+      "path": "MEMORY.md",
+      "sha256": "99c786049c260f6baf7aec68a5c0f59907861afe9b867da009440613bdddb907",
+      "bytes": 15,
+      "mtimeMs": 1783934874049.629
+    }
+  ]
+}

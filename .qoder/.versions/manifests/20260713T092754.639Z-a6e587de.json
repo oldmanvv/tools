@@ -1,0 +1,32 @@
+{
+  "formatVersion": 1,
+  "snapshotId": "20260713T092754.639Z-a6e587de",
+  "commitHash": "a6e587de58cb6d93e28eb4e0377f0d476da4877e",
+  "tagName": "snapshot/20260713/v0002-092754639Z",
+  "dailyVersion": 2,
+  "createdAt": "2026-07-13T09:27:54.639Z",
+  "operation": "agent_team_memory_add",
+  "gitEngine": "system",
+  "gitEnginePolicy": "auto",
+  "systemGitAvailable": true,
+  "scope": "agent",
+  "scopeId": "fa94ba6aa07e",
+  "agentId": "fa94ba6aa07e",
+  "sourceSet": {
+    "includeSessions": false
+  },
+  "files": [
+    {
+      "path": "MEMORY.md",
+      "sha256": "f9288098a71384720cc55231ba5f613af96e802653eace6b25768f77e9f741c8",
+      "bytes": 513,
+      "mtimeMs": 1783934874638.998
+    },
+    {
+      "path": "metadata/agent-team-task-memory-items.json",
+      "sha256": "dc06a81fc106a4f2680b927d336453e9a70c7c90b376031d9f1211ae7aae27ef",
+      "bytes": 828,
+      "mtimeMs": 1783934874639.2957
+    }
+  ]
+}

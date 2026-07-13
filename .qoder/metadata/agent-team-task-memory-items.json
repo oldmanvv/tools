@@ -1,0 +1,44 @@
+{
+  "formatVersion": 1,
+  "updatedAt": "2026-07-13T17:30:18.982+08:00",
+  "items": [
+    {
+      "id": "agent_team_mem_25cc17112ea11e29",
+      "sourceKey": "agent_team:team_group_3vith6kzdp:mission_5ba0d8d7fcf2:task_a7hqqamhof:work_event",
+      "groupId": "team_group_3vith6kzdp",
+      "groupTitle": "文章增删改查发布系统",
+      "memoryKind": "completion_summary",
+      "roleId": "frontend_developer",
+      "roleLabel": "前端开发工程师",
+      "roleAliases": [
+        "Frontend Developer"
+      ],
+      "path": "MEMORY.md",
+      "startLine": 13,
+      "endLine": 14,
+      "contentHash": "sha256:1ced6ea8e324e79156f5f77efa760a9eccb103faedc54bf0b5cbc37729b9ec7f",
+      "createdAt": "2026-07-13T17:27:54.637+08:00",
+      "updatedAt": "2026-07-13T17:27:54.637+08:00",
+      "supersedes": []
+    },
+    {
+      "id": "agent_team_mem_0b60cc4dbe1e2305",
+      "sourceKey": "agent_team:team_group_3vith6kzdp:mission_5ba0d8d7fcf2:leader_coordination:work_event",
+      "groupId": "team_group_3vith6kzdp",
+      "groupTitle": "文章增删改查发布系统",
+      "memoryKind": "completion_summary",
+      "roleId": "leader",
+      "roleLabel": "负责人",
+      "roleAliases": [
+        "统筹"
+      ],
+      "path": "MEMORY.md",
+      "startLine": 17,
+      "endLine": 18,
+      "contentHash": "sha256:dafb2e5530992390a602a7a2cf98cd27bc8a249f80fd3bae4a6d7598c53b54d1",
+      "createdAt": "2026-07-13T17:30:18.982+08:00",
+      "updatedAt": "2026-07-13T17:30:18.982+08:00",
+      "supersedes": []
+    }
+  ]
+}
